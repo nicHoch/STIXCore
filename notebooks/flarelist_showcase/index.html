@@ -70,7 +70,7 @@
 <body>
 <main>
 
-<h1>STIX L3 flare list: request for feedback</h1>
+<h1>STIX flare list as level-3 product: request for feedback</h1>
 <p class="sub">Solar Orbiter / STIX &middot; preliminary flare list, version V05 &middot; November 2026</p>
 
 <figure class="cover">
@@ -84,7 +84,7 @@
 
 <p>Dear colleagues,</p>
 <p>
-  the STIX team is preparing the first release of the STIX L3 flare list for the Solar Orbiter Archive (SOAR).
+  the STIX team is preparing the first release of the STIX L3 flare list for the Solar Orbiter Archive (SOAR). SOAR is expected to be replaced early next year by ESA's HelioPhysics Archive (<a href="https://hpa.esa.int/hpa/" target="_blank" rel="noopener">HPA</a>), which already exists; so below we write SOAR/HPA.
   Before we publish it, we would like to hear from you: from the STIX team and from everyone who works, or plans to
   work, with STIX flares. This page has a notebook that walks through the flare list, the data files, and how to send
   us your feedback.
@@ -95,7 +95,7 @@
   <p>The content, the columns and their definitions, and the values themselves <strong>may still change</strong>.</p>
   <p>
     <strong>Please do not use these files for scientific analyses or publications.</strong> Use the flare list for
-    science only once it is published in SOAR.
+    science only once it is published in SOAR/HPA.
   </p>
 </div>
 
@@ -122,14 +122,14 @@
   <li>Does it support your usual use cases, for example the way you look for specific flares?</li>
   <li>Is something typical missing: a column, a value, a description that is unclear?</li>
   <li>
-    Only a few standard header keywords of a file are searchable in SOAR. For the monthly flare list files we reuse
+    Only a few standard header keywords of a file are searchable in SOAR/HPA. For the monthly flare list files we reuse
     them for dedicated search options: the smallest / largest flare (net peak flux at 1 AU) and the shortest /
     longest flare duration (section 7 of the notebook). Are these the right values to search by, or would others in
     these keywords serve you better?
   </li>
 </ul>
 <p class="note">
-  The flare list will be published as <strong>monthly files</strong> in SOAR, one file per month. For this feedback
+  The flare list will be published as <strong>monthly files</strong> in SOAR/HPA, one file per month. For this feedback
   round only, we also merged the monthly files into a year file and a mission file (January 2022 to August 2026),
   so that you can easily look up <strong>your favourite flares</strong>, the ones you know well from your own
   work. Check the numbers we computed for them: peak counts and fluxes, background, location, observing geometry.
@@ -223,8 +223,8 @@
     <tr><td><code>matplotlib</code></td><td>&ge; 3.8</td><td>plots</td></tr>
     <tr><td><code>pandas</code></td><td>&ge; 2.0</td><td>tables and time handling</td></tr>
     <tr><td><code>jinja2</code></td><td>&ge; 3.0</td><td>table styling</td></tr>
-    <tr><td><code>jupyterlab</code></td><td>&ge; 4.0</td><td>running the notebook</td></tr>
-    <tr><td><code>ipywidgets</code></td><td>&ge; 8.0</td><td><em>optional:</em> radio buttons to choose the data set</td></tr>
+    <tr><td><code>jupyter</code></td><td>&ge; 1.1</td><td>running the notebook: JupyterLab and the classic Jupyter Notebook</td></tr>
+    <tr><td><code>ipywidgets</code></td><td>&ge; 8.0</td><td>radio buttons to choose the data set (already included in <code>jupyter</code>)</td></tr>
     <tr><td><code>stixpy</code></td><td></td><td><em>optional:</em> only section 6, opening the data files of one flare</td></tr>
   </tbody>
 </table>
@@ -238,7 +238,7 @@ pip install -r requirements.txt</code></pre>
   </li>
   <li>Start Jupyter, open <code>STIX_L3_flarelist_showcase.ipynb</code>, choose the data set in section 2 and
     run all cells:
-<pre><code>jupyter lab</code></pre>
+<pre><code>jupyter lab          # or: jupyter notebook</code></pre>
   </li>
 </ol>
 <p class="note">
@@ -266,7 +266,7 @@ pip install -r requirements.txt</code></pre>
 <h2>What happens with your feedback</h2>
 <ul>
   <li><strong>Obvious errors</strong> (wrong values, broken columns, misleading descriptions) will be fixed before
-    the first release in SOAR.</li>
+    the first release in SOAR/HPA.</li>
   <li><strong>New requests</strong> (additional columns, values or header keywords) will be collected and
     prioritised, and may come in a later version of the flare list. Your comments and &#128077; reactions in the
     issues help us set the priorities.</li>

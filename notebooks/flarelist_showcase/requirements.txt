@@ -8,9 +8,9 @@ sunpy>=6.0
 matplotlib>=3.8
 pandas>=2.0
 jinja2>=3.0        # table styling (pandas Styler)
-jupyterlab>=4.0
+jupyter>=1.1       # JupyterLab and the classic Jupyter Notebook
 
-# optional: radio buttons to choose the data set (without it, set DATASET in the parameters cell)
+# radio buttons to choose the data set (already included in jupyter; without it, set DATASET in the parameters cell)
 ipywidgets>=8.0
 
 # optional, only for section 6 (open the data files of one flare): stixpy
